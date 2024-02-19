@@ -103,7 +103,7 @@ producto de las decisiones adoptadas en los numerales anteriores, se reformara e
 artículo quinto del Estatuto Social de dicha compañía, según consta en el Acta
 respectiva.
 
-**CUARTA: FUSIÓN POR ABSORCIÓN. **- La señora George Santiago Sanchez Román y
+**CUARTA: FUSIÓN POR ABSORCIÓN. ** - La señora George Santiago Sanchez Román y
 el señor FRANCISCO JAVIER PEREZ SANCHEZ , en las calidades en las que comparece, a
 nombre y representación de las compañíasLORETO S.A; ROMAN S.A; RIVERA &
 ASOCIADOS S.A..;DIAMOND LAB S.A.; LAIPA S.A, según consta en la
@@ -244,7 +244,7 @@ en participaciones de $1 cada una. CUATRO. - Bajo Juramento declara que en la
 actualidad los socios que suscriben el aumento de capital de la compañía PRINTS
 CÍA. LTDA.".
 
-**DÉCIMA: DOCUMENTOS HABILITANTES. **- Se agregan como documentos
+**DÉCIMA: DOCUMENTOS HABILITANTES. ** - Se agregan como documentos
 habilitantes a la presente escritura, los siguientes: a) Nombramientos y copias de
 cédula y certificados de votación de los comparecientes, b) Actas de Juntas
 Generales Extraordinarias y Universales de Socios de las compañías PRINTS CIA.
