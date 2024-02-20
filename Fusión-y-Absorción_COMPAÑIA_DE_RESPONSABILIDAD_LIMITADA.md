@@ -28,6 +28,8 @@ Razón por la cual solicitó a su persona se sirva de conformidad a la Ley, auto
 presente causa.
 Atentamente,
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/0b6baae0-0795-49c4-a394-3503025e9a95)
+
 **DANIELA STEFANY LEÓN JARA**
 
 **GERENTE GENERAL Y REPRESENTANTE LEGAL DE PRINTS CIA. LTDA.**
@@ -259,6 +261,8 @@ ROMAN S.A; CALISTEN S.A; LAIPA S.A; yDIAMOND LAB;.,
 debidamente otorgados por los Registros de la Propiedad del cantón QUITO,
 respectivamente. Usted señor Notario se servirá agregar las demás cláusulas de
 estilo para la plena validez de este instrumento.
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/2f85a325-b1af-4833-8318-387cab8ca070)
 
 ABG: Doctor Bolívar Peña Malta
 
@@ -505,6 +509,8 @@ Por la Cía LEON & SOCIADOS CIA.LTDA
 
 **RUC #12345567123**
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/d8ce55e0-95f8-4cb3-8eef-2af6a1b9fc5e)
+
 **DANIELA STEFANY LEÓN JARA GERENTE**
 
 **GENERAL Y REPRESENTANTE LEGAL D.I**
@@ -515,6 +521,8 @@ Por la Cía LEON & SOCIADOS CIA.LTDA
 
 **R.U.C.# 135454656**
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/247d692b-c025-4159-86c4-5f1b8342ead8)
+
 **la señora George Santiago Sanchez Román**
 
 **GERENTE GENERAL Y REPRESENTANTE**
@@ -524,6 +532,8 @@ Por la Cía LEON & SOCIADOS CIA.LTDA
 **Por la Cía ROMAN**
 
 **S.A R.U.C.#**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/5dda4494-e4c0-4e66-b3e3-265ae4db7a03)
 
 **6354638376**
 
@@ -537,6 +547,8 @@ Por la Cía LEON & SOCIADOS CIA.LTDA
 
 **R.U.C.# 14343234**
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/4cd157fe-f70b-4e69-8a9e-acaf0c942ba4)
+
 **la señora George Santiago Sanchez Román**
 
 **GERENTE GENERAL Y REPRESENTANTE**
@@ -547,6 +559,8 @@ Por la Cía LEON & SOCIADOS CIA.LTDA
 
 **LAB R.U.C.# 14343234**
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/06813c6b-e4f7-493f-abab-65399c014e28)
+
 **la señora George Santiago Sanchez Román**
 
 **GERENTE GENERAL Y REPRESENTANTE**
@@ -556,6 +570,8 @@ Por la Cía LEON & SOCIADOS CIA.LTDA
 **Por la Cía LAIPA S.A**
 
 **R.U.C.# 14343234**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/4a77ccbe-bb6d-4269-aa83-2e25ae46a50b)
 
 **FRANCISCO JAVIER PEREZ SANCHEZ**
 
@@ -604,6 +620,8 @@ Mercantil del Cantón QUITO de fecha 05 de Marzo del 2008.
 
 Atentamente
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/3436bd2d-7a13-41cd-bdac-24647d395a44)
+
 Ab. Karina Aguirre
 
 Romoleroux SECRETARIA
@@ -614,6 +632,8 @@ Acepto la designación constante en el nombramiento de GERENTE GENERAL que
 antecede- QUITO enero12 de 2020
 
 DANIELA STEFANY LEÓN JARA
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/61b8479c-0453-45e8-8423-9a3c1a3e89b4)
 
 **D.I #1150609152**
 
@@ -708,13 +728,19 @@ modificaciones con lo que se declara concluida la sesión a las 09h00; firmando 
 constancia todos los Accionistas concurrentes, el Presidente y el infrascrito
 Secretario que certifica.
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/cfde0fac-cb88-417a-930d-1fd831fc31af)
+
 SR CARLOS ANDRES TACURI LEÓN
 
 Presidente de la Junta PRINTS CIA LTDA
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/bb8b07d1-f12f-4d13-a8df-0591972fce15)
+
 SR. DANIELA STEFANY LEÓN JARA
 
 Secretaria de la Junta
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/3eec1512-9738-4939-843a-f47cf65452e4)
 
 SRA. MARIA RODRIGUEZ
 
@@ -726,16 +752,19 @@ IÑIGUEZ ACCIONISTA
 
 SR CARLOS ANDRES TACURI LEÓN
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/06a11e87-bec6-4628-b464-624e13c6bd26)
 
 ACCIONISTA
 
 SR. DANIELA STEFANY LEÓN JARA
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/d0198a91-3375-46dc-b1fc-62badabd7d12)
+
 Secretaria de la Junta
 
-SRA. MARIA RODRIGUEZ
+SRA. MARIA RODRIGUEZ IÑIGUEZ ACCIONISTA
 
-IÑIGUEZ ACCIONISTA
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/41051531-da3c-4dee-bdb7-270b6bfd2e44)
 
 QUITO , noviembre 26
 
@@ -763,10 +792,14 @@ de enerodel 2000.
 
 LCDA. LISSETTE NATHALIE CORDOVA ZAMBRANO
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/c8794c3a-18ba-49e5-9002-9be75e7ac69d)
+
 SECRETARIA AD-HOC
 
 Acepto la designación constante en el nombramiento de GERENTE GENERAL que
 antecede. – QUITO noviembre 26 del 2007
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/f8f51c91-d41f-45ca-a663-ac4f7cadd4d9)
 
 ING. la señora George Santiago Sanchez Román C.I:
 
@@ -847,17 +880,7 @@ queda aprobada en forma unánime por los Accionistas y sin modificaciones con lo
 declara concluida la sesión a las 12h00; firmando para constancia todos los Accionistas
 concurrentes, el Presidente y el infrascrito Secretario que certifica.
 
-**Sr. CARLOS ANDRES TACURI LEÓN                   Sra. George Santiago Sanchez Román**
-
-**Presidente de la Junta                          Secretario de la Junta**
-
-**LORETO S.A**
-
-**Accionista**
-
-**Sra. MARIA RODRIGUEZ**
-
-**IÑIGUEZ Accionista**
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/12f74764-f9bd-4727-b1a4-bed01bde8fd2)
 
 ### **LISTA DE ACCIONISTAS PRESENTES EN LA JUNTA GENERAL EXTRAORDINARIA Y UNIVERSAL DE LA COMPAÑÍALORETO S.A, CELEBRADA EL DÍA 21 DE enero DEL 2020.**
 
@@ -889,6 +912,8 @@ septiembre del 2003.
 
 Atentamente,
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/93e6001f-ba00-4a81-aa8b-b9402edec5d4)
+
 **Abg. Cynthia Sánchez Solórzono**
 
 **SECRETARIA AD-HOC**
@@ -896,6 +921,8 @@ Atentamente,
 Acepto la designación constante en el Nombramiento de **PRESIDENTE **que antecede.-
 
 QUITO Enero 14 del 2019.
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/99e29239-59e0-49d2-a66f-294264c38547)
 
 **ING. la señora George Santiago Sanchez Román**
 
@@ -912,7 +939,7 @@ el Nombramiento de **Presidente**, de la Compañía **ROMAN S.A.**, a favor de
 **George Santiago Sanchez Román**, a foja **7.031**, Registro Mercantil número
 **1.247**.
 
-![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/2a864595-c941-457a-864d-6e2937973ba5)
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/f7970a54-7b8c-4acd-b680-81b8c38d5bf7)
 
 ACTA DE SESIÓN DE JUNTA GENERAL EXTRAORDINARIA Y UNIVERSAL DE
 ACCIONISTAS DE LA COMPAÑÍA **“ROMAN S.A”** CELEBRABA EL DÍA 21 DE eneroDEL
@@ -976,23 +1003,11 @@ queda aprobada en forma unánime por los Accionistas y sin modificaciones con lo
 declara concluida la sesión a las 15h00; firmando para constancia todos los Accionistas
 concurrentes, el Presidente y el infrascrito Secretario que certifica.
 
-**Sr. CARLOS ANDRES TACURI LEÓN     Sr. George Santiago Sanchez Román**
-
-**Presidente de la Junta            Secretario de la Junta**
-
-**ROMAN S.A.**
-
-**Accionista**
-
-
-
-**Sra. MARIA RODRIGUEZ**
-
-**IÑIGUEZ Accionista**
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/f6b11994-ca4b-4be3-bce9-549cf435a401)
 
 ### **LISTA DE ACCIONISTAS PRESENTES EN LA JUNTA GENERAL EXTRAORDINARIA Y UNIVERSAL DE LA COMPAÑÍA ROMAN S.A., CELEBRADA EL DÍA 21 DE enero DEL 2020.**
 
-![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/bd48689e-123e-4ab9-9838-3eded5396db0)
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/0fb1ff47-dae2-4029-9dc9-f9c0b5b7b6f9)
 
 ACTA DE SESIÓN DE JUNTA GENERAL EXTRAORDINARIA Y UNIVERSAL DE
 ACCIONISTAS DE LA COMPAÑÍA **“CALISTEN S.A”** CELEBRABA EL DÍA 21 DE
@@ -1057,23 +1072,11 @@ queda aprobada en forma unánime por los Accionistas y sin modificaciones con lo
 declara concluida la sesión a las 10h00; firmando para constancia todos los Accionistas
 concurrentes, el Presidente y el infrascrito Secretario que certifica.
 
-**Sr. CARLOS ANDRES TACURI LEÓN     Sr. George Santiago Sanchez Román**
-
-**Presidente de la Junta            Secretario de la Junta**
-
-**ROMAN S.A.**
-
-**Accionista**
-
-
-
-**Sra. MARIA RODRIGUEZ**
-
-**IÑIGUEZ Accionista**
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/7a9aa69c-9252-4010-9e94-59d87726c3d4)
 
 ### **LISTA DE ACCIONISTAS PRESENTES EN LA JUNTA GENERAL EXTRAORDINARIA Y UNIVERSAL DE LA COMPAÑÍA CALISTEN S.A., CELEBRADA EL DÍA 21 DE enero DEL 2020.**
 
-![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/a927a05b-3631-4b50-bbe1-d90613c30bf9)
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/fc389bb4-2cf1-4f13-81ca-4ba2c3b2fe3b)
 
 QUITO , septiembre 29 del 2019
 
@@ -1110,6 +1113,8 @@ con cédula de ciudadanía No. 0909162752.
 
 QUITO , septiembre 29 del 2019.
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/1a83f7b6-2428-43f8-9a35-9875db39a81e)
+
 **ING. la señora George Santiago Sanchez Román**
 
 **GERENTE GENERAL**
@@ -1123,7 +1128,7 @@ el Nombramiento de **Gerente General**, de la Compañía **CALISTEN S.A.**, a fa
 **George Santiago Sanchez Román**, a foja **91.838**, Registro Mercantil número
 **16.813**.
 
-![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/8caa1c58-9195-4f1e-bef1-ce9f8a810929)
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/b13f2c05-0cf3-4b55-b086-2cfc83b45d11)
 
 ACTA DE SESIÓN DE JUNTA GENERAL EXTRAORDINARIA Y UNIVERSAL
 DE ACCIONISTAS DE LA COMPAÑÍA “LAIPA S.A” CELEBRABA EL DÍA 21 DE
@@ -1190,22 +1195,11 @@ queda aprobada en forma unánime por los Accionistas y sin modificaciones con lo
 declara concluida la sesión a las 14h00; firmando para constancia todos los Accionistas
 concurrentes, el Presidente y el infrascrito Secretario que certifica.
 
-**Sr. CARLOS ANDRES TACURI LEÓN            Sr. FRANCISCO PEREZ León**
-
-**Presidente de la Junta                   Secretario de la Junta**
-
-**ROMAN S.A.**
-
-**Accionista**
-
-
-**Sra. MARIA RODRIGUEZ**
-
-**IÑIGUEZ Accionista**
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/d2b1a45e-dd11-430d-b707-82b86dc04a38)
 
 ### **LISTA DE ACCIONISTAS PRESENTES EN LA JUNTA GENERAL EXTRAORDINARIA Y UNIVERSAL DE LA COMPAÑÍA LAIPA S.A., CELEBRADA EL DÍA 21 DE eneroDEL 2020.**
 
-![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/88453c5f-96b8-411e-ad55-17346775957f)
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/a3f769b3-7200-41b7-9c06-2e12a2540e78)
 
 QUITO, marzo 09 del 2019
 
@@ -1235,12 +1229,16 @@ enero del 2014.
 
 Muy atentamente
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/34ed35ff-3dd5-4de2-8c82-b14474d9e29a)
+
 **ABG. KARINA AGUIRRE ROMO-LEROUX**
 
 **SECRETARIA AD-HOC**
 
 ACEPTO LA DESIGNACIÓN constante en el Nombramiento de **GERENTE GENERAL** que
 antecede.- QUITO, marzo 09 del 2019.
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/c36b2613-1341-431f-8db4-9d1b1c568793)
 
 **FRANCISCO JAVIER PEREZ**
 
@@ -1257,6 +1255,8 @@ Nombramiento de **GERENTE GENERAL** de la Compañía **LAIPA S.A.**, a favor de
 **2.846** y anotado el diez de marzo del dos mil, bajo el número **7.873** del Repertorio, a las
 13:38 horas.- 2.- Se tomó nota de este Nombramiento a foja **97.517**, del Registro
 Mercantil del **2.003**, al margen de la inscripción respectiva.
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/db5e51a1-1ab0-4c37-9a0c-b4619202b701)
 
 — ________________________
 **AB. ZOILA CEDEÑO PRADERA**
@@ -1302,6 +1302,8 @@ Acepto la designación constante en el Nombramiento de PRESIDENTE que antecede.-
 
 QUITO , Enero 16 del 2008
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/150e84a7-c7a6-44f9-92a4-11abf415d907)
+
 **ING. George Santiago Sanchez Román C.I**
 
 **090916275-2**
@@ -1322,7 +1324,7 @@ Presidente, de la CompañíaDIAMOND LAB S.A., a favor de George Santiago Sanchez
 foja 22.745, Registro Mercantil número 3.888.- 2.- Se tomó nota de este Nombramiento a foja 49.525,
 del Registro Mercantil del 2.006, al margen de la inscripción respectiva.
 
-![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/4c9a325b-83df-4d13-be7d-ca9c2c1027f5)
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/3745880d-e1f9-4056-acc1-2c2ce5a8bc81)
 
 # ACTA DE SESIÓN DE JUNTA GENERAL EXTRAORDINARIA Y UNIVERSAL DE ACCIONISTAS DE LA COMPAÑIA “MILENIUM LAB S.A.” CELEBRADA EL DIA 21 DE eneroDEL AÑO 2009
 
@@ -1381,24 +1383,11 @@ unánime por los Accionistas y sin modificaciones con lo que se declara concluid
 13h00 firmando para constancia todos los Accionistas concurrentes, el Presidente y el Infrascrito
 Secretario que certifica.
 
-Sr. CARLOS ANDRES TACURI LEÓN                     Sr. George Santiago Sanchez Román
-
-Presidente de la Junta                            Secretario de la
-JuntaDIAMOND LAB S.A.
-
-Accionista
-
-
-
-Sra. MARIA
-
-RODRIGUEZ IÑIGUEZ
-
-Accionista
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/8b91bc46-8ce2-4b31-ac3e-d8244ddcd1c0)
 
 ### **LISTA DE ACCIONISTAS PRESENTES EN LA JUNTA GENERAL EXTRAORDINARIA Y UNIVERSAL DE LA COMPAÑÍADIAMOND LAB S.A., CELEBRADA EL DÍA 21 DE eneroDEL 2009**
 
-![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/c42b237c-447d-40a9-911e-42c4e4765c16)
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/f56269b6-d39d-42f5-9f12-8f028b49c2e1)
 
 ![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/0b0676b5-1b8b-4739-ac82-19ddba1462d9)
 
@@ -1425,8 +1414,463 @@ ESCRITURA DE FUSIÓN POR ABSORCIÓN **CELEBRADA ENTRE LAS COMPAÑÍAS**
 QUE SELLO Y FIRMO EN LA CIUDAD DE QUITO , 22 DE NOVIEMBRE DEL DOS MIL
 VEINTIDÓS, DE TODO LO CUANTO DOY FE.
 
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/9b5ba4e4-cadb-4f3e-ae71-ef325c2f477c)
+
 **Dr. Flor de Maria Rivadeneira Fácome**
 
-NOTARIA VIGESIMO CUARTA DEL CANTÓN QUITO
+**# NOTARIA VIGESIMO CUARTA DEL CANTÓN QUITO**
 
-PAG58
+RAZÓN: DOY FE QUE EN ESTA FECHA HE TOMADO NOTA AL MARGEN DE LA MATRIZ
+CORRESPONDIENTE. DE FECHA TREINTA DE OCTUBRE DEL DOS MIL VEINTIDÓS, EN
+CUMPLIMIENTO A LO DISPUESTO EN EL ARTÍCULO SEGUNDO DE LA RESOLUCIÓN
+NÚMERO SC-IJ-DJCPTE-G-10-0000666 DE FECHA UNO DE FEBRERO DEL DOS MIL
+VEINTIDÓS, DEL INTENDENTE DE COMPAÑÍAS DE QUITO , EN LA QUE APRUEBA: A) LA
+DISOLUCIÓN ANTICIPADA DE LAS **COMPAÑÍASLORETO S.A, ROMAN S.A., CALISTEN**
+**S.A., LAIPA S.A. yDIAMOND LAB , B) LA FUSIÓN QUE POR ABSORCIÓN HACE**
+**COMPAÑÍAS PERNILG S.A.;** C) EL AUMENTO DE CAPITAL SUSCRITO POR CIENTO TRES
+MIL DOSCIENTOS DOLARES DE LOS ESTADOS UNIDOS DE AMÉRICA, DIVIDIDO EN
+CIENTO TRES MIL DOSCIENTAS ACCIONES DE UN DÓLAR CADA UNA DE ELLAS, CON
+LO QUE DICHO CAPITAL ASCIENDE A LA SUMA DE TRES MILLONES CIENTO TRES MIL
+DOSCIENTOS DOLARES DE LOS ESTADOS UNIDOS DE AMÉRICA; Y, D) LA REFORMA
+DEL ESTATUTO, DE CONFORMIDAD CON LOS TÉRMINOS CONSTANTES EN LA
+REFERIDA ESCRITURA QUITO TRES DE FEBRERO DEL DOS MIL DIEZ.
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/9b5ba4e4-cadb-4f3e-ae71-ef325c2f477c)
+
+**Dr. Flor de Maria Rivadeneira Fácome**
+
+**# NOTARIA VIGESIMO CUARTA DEL CANTÓN QUITO**
+
+**# NOTARIA VIGÉSIMO CUARTA DEL CANTÓN QUITO**
+
+**## LA REGISTRADORA MERCANTIL DEL CANTÓN QUITO**
+
+1-. Certifica: que con fecha veintiséis de Febrero del dos mil veintidos en
+cumplimiento de lo ordenado en la Resolución N° SC-IJ-DJCPTE- G-10-0000666,
+dictada el 1 de febrero del 2022, por el Intendente de Compañías de QUITO, **Dr.**
+**Rodrigo Carpio Jaramillo, queda inscrita la presente escritura pública** junto con la
+resolución antes mencionada, la misma que contiene la Disolución Anticipada y
+Cancelación de Inscripción de las compañíasLORETO S.A, **ROMAN S.A.,**
+**CALISTEN S.A., LAIPA S.A. yDIAMOND LAB, que por Fusión por**
+**Absorción hace la COMPAÑÍA PERNILG S.A**, de las compañías antes
+mencionadas; Aumento del Capital Suscrito y Reforma de Estatuto de la
+**COMPAÑÍA PERNILG S.A.**, de fojas 18.381 a 18.437,
+Registro Mercantil número 3.500.-
+
+2.- Se efectuaron tres anotaciones de la Disolución y Cancelación de Inscripción de
+las compañíasLORETO S.A, R**OMAN S.A., CALISTEN S.A.,**
+**LAIPA S.A. yDIAMOND LAB.**, al margen de las inscripciones respectivas.-
+
+3.- Se efectuaron dos anotaciones de la Fusión por Absorción, al margen de las
+inscripciones respectivas.
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/6f9d2adf-7731-4046-90f5-f5f7ac792185)
+
+**# RESOLUCIÓN**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/f163abe1-6a69-4ff8-abcb-aaf711731a4a)
+
+RESOLUCIÓN No. SC-IJ-DJCPTE-G-10-
+
+RODRIGO CARPIO JARAMILLO
+
+INTENDENTE DE COMPAÑIAS DE QUITO
+
+CONSIDERANDO:
+
+QUE el 30 de octubre de 2022, se ha otorgado ante la Notaria Vigesima Cuarta del
+cantón QUITO , la escritura pública de fusión por absorción de las
+compañíasLORETO S.A, **ROMAN S.A., CALISTEN S.A., LAIPA S.A.**
+**yDIAMOND LAB, por la COMPAÑÍA PERNILG S.A.**, disolución
+anticipada de las primeras, aumento de capital y reforma del estatuto de esta última.
+
+QUE los señores **DANIELA STEFANY LEÓN JARA**, en su calidad de Gerente General
+de la compañía **PERNILG S.A.**, Carla Camila Antonio Ocaña Moreira, en su calidad
+de Gerente General, Presidente, Gerente General y Presidente de las
+compañíasLORETO S.A, **ROMAN S.A., RIVERA** **Y**
+**ASOCIADOS S.A., LAIPA S.A. yDIAMOND LAB**, respectivamente, con el
+patrocinio del señor abogado René Sánchez Cazar, han presentado copias de dicha
+escritura; la misma que reúne los requisitos de Ley;
+
+QUE el Departamento de Inspección de Compañías, ha emitido informe favorable No.
+SC.IÇI.DDI.G. 10-0038 de 21 de febrero de 2023, con el que procede a ampliar el
+Informe de Inspección No. SC.ICI.DDI.G.09.1189 de 28 de diciembre de 2022 para la
+aprobación solicitada.
+
+QUE el Departamento Jurídico de Concurso Preventivo y Trámites Especiales, ha
+emitido informe favorable No. SC-J-DJCPTE-G-10-0112 de 26 de febrero de 2023,
+para la aprobación solicitada.
+
+En ejercicio de las atribuciones delegadas por el señor Superintendente de Compañías,
+mediante Resoluciones Nos. ADM-08232 de 14 de agosto de 2022, ADM-08398 de 5
+de octubre de 2022. y. ADM.08458 de 24 de octubre de 2022,
+
+RESUELVE:
+ARTÍCULO PRIMERO.- APROBAR: a) la disolución anticipada de **las compañías**
+**ROSALIA S.A., ROMAN S.A., CALISTEN S.A., LAIPA S.A. y**
+**MILENIUM LAB**, b) la fusión que por absorción hace **CAPMUL**
+**S.A.** , c) el aumento de capital suscrito por CIENTO TRES MIL DOSCIENTOS
+DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA, dividida en CIENTO
+TRES MIL DOSCIENTAS acciones de UN DÓLAR cada una de ellas, con lo que
+dicho capital asciende a la suma de TRES MILLONES CIENTO TRES MIL
+DOSCIENTOS DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA; y. d) la
+reforma del estatuto de conformidad con los términos constantes en la referida
+escritura.
+
+ARTÍCULO SEGUNDO DISPONER que el Notario Vigésimo cuarto del cantón QUITO
+, al margen de la matriz de la escritura pública que se aprueba, tome nota del
+contenido de la presente Resolución y siente razón de esta anotación.
+
+ARTÍCULO TERCERO. DISPONER que el Registrador Mercantil del cantón QUITO
+a) inscribe la referida escritura pública junto con la presente Resolución, archive una
+copia de dicha escritura y devuelva las restantes con la razón de la inscripción que se
+ordena; y, b) cumpla las demás prescripciones contenidas en la Ley de Registro.
+
+ARTÍCULO CUARTO DISPONER que el Notario Décimo Cuarto del cantón Quito,
+anote al margen de la matriz de la escritura pública del 23 de octubre de 2018, por la
+cual se constituyó la compañía **PERNILG S.A.**. que ha absorbido
+a las compañías LORETO S.A,** ROMAN S.A., CALISTEN S.A.,**
+**LAIPA S.A. yDIAMOND LAB**, ha aumentado su capital y reformado su estatuto,
+mediante la escritura pública que se aprueba por la presente Resolución y siente razón
+de esta anotación.
+
+ARTÍCULO QUINTO DISPONER que el Registrador Mercantil del cantón QUITO ,
+cancele las inscripciones correspondientes a las escrituras públicas de constitución de
+las compañíasLORETO S.A,** ROMAN S.A., CALISTEN S.A.,**
+**LAIPA S.A. yDIAMOND LAB** en virtud de que dichas compañías han sido
+absorbidas por la compañía **PERNILG S.A**.
+
+ARTÍCULO SEXTO DISPONER que los Notarios Vigésimo, Vigesimo Noveno,
+Vigésimo Quinto, Vigésimo Quinto, Vigésimo Noveno del cantón QUITO , anoten al
+margen de las matrices de las escrituras públicas del 8 de agosto de 2018, 20 de agosto
+de 2018, 17 de agosto de 2016, respectivamente, por las cuales se constituyeron las
+compañíasLORETO S.A, ROMAN S.A., CALISTEN S.A., LAIPA S.A. yDIAMOND LAB en
+su orden, que mediante la presente Resolución se ha dispuesto la cancelación de las
+inscripciones de las compañías en el Registro Mercantil del cantón QUITO . Los
+señores Notarios sentarán razón de estas anotaciones.
+
+ARTÍCULO SÉPTIMO, DISPONER que los señores Registradores de la Propiedad,
+anoten esta Resolución al margen de todas las inscripciones de bienes inmuebles que
+hayan adquirido con anterioridad a esta fecha las compañías que hoy se absorben.
+
+ARTÍCULO OCTAVO DISPONER que un extracto de la indicada escritura pública se
+publique, por una vez, en uno de los periódicos de junior circulación en la ciudad de
+QUITO . Un ejemplar de la publicación deberá entregarse a este Despacho.
+
+CUMPLIDO, vuelva el expediente
+
+COMUNIQUESE - DADA y firmada en la Superintendencia de Compañías, en
+QUITO , a un día del mes de febrero del 2023.
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/b7353bde-4b71-4e6d-b61a-4e9aab08ff3c)
+
+**# EXTRACTO**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/7ed24444-f10b-4aac-bc22-1a7a44e89c64)
+
+EXTRACTO
+
+DE LA ESCRITURA PÚBLICA DE FUSIÓN POR ABSORCIÓN DE LAS
+COMPAÑÍASLORETO S.A, **ROMAN S.A., CALISTEN S.A., LAIPA S.A.**
+**yDIAMOND LAB**, POR LA COMPAÑÍA **PERNILG S.A.**, DISOLUCIÓN
+ANTICIPADA DE LAS PRIMERAS, AUMENTO DE CAPITAL Y REFORMA DEL
+ESTATUTO DE ESTA ÚLTIMA.
+
+Se comunica al público que la compañía **PERNILG S.A**, absorbió a las
+compañíasLORETO S.A, **ROMAN S.A., CALISTEN S.A., LAIPA S.A.**
+**yDIAMOND LAB**, la disolución anticipada de las compañías absorbidas, el aumento
+de capital y reforma del estatuto de la compañía absorbente, por escritura pública
+otorgada ante el Notario Vigésimo cuarto del cantón QUITO , el 30 de octubre de
+2022. Fue aprobada por la Superintendencia de Compañías mediante Resolución No.
+SC-IJ-DJCPTE-G-10- 
+
+DATOS DE LA ABSORBENTE: PERNILG S.A
+
+1.- **DOMICILIO**: Ciudad de QUITO, cantón QUITO, provincia de QUITO.
+
+2.- **DURACIÓN**: DIEZ AÑOS, desde su inscripción.
+
+3. **CAPITAL SUSCRITO**: TRES MILLONES CIENTO TRES MIL
+DOSCIENTOS DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA, dividido
+en TREINTA MIL acciones de CIEN DÓLARES cada una de la serie A, pagadas en
+su totalidad. Y ciento tres mil doscientos acciones ordinarias y nominativas, de un
+dólar cada una de la serie B, pagadas en su totalidad,
+
+4. **OBJETO**: Su actividad predominante es: La comercialización, distribución,
+importación, exportación, representación de toda clase de productos de construcción
+en general...
+
+5. **ADMINISTRACIÓN Y REPRESENTACIÓN LEGAL**: Está a cargo del
+Presidente y del Gerente General. El representante legal es el Gerente General.
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/c9d51b4d-742a-44dd-8a63-20d8b0d7b85b)
+
+**# PUBLICACIÓN DEL EXTRACTO**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/1e082c85-6132-4cc3-a647-611ca7ede447)
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/fb846b5c-cb9d-4aa7-9a53-811025733c37)
+
+**# INFORME DE INSPECCIÓN**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/31a411f5-67de-4958-86c4-5bcff43006da)
+
+ASUNTO: ALCANCE AL INFORME DE INSPECCIÓN No: SC.ICI.DDI.G.09.1189 DE
+2022-12-28 RELACIONADO CON EL TRÁMITE DE FUSIÓN POR ABSORCIÓN QUE HACE
+PERNILG S.A., SOBRE LAS COMPAÑÍASLORETO S.A, **ROMAN S.A., CALISTEN S.A.,**
+**LAIPA S.A. yDIAMOND LAB**, CUANTÍA: US $ 103.200,00 (SEGUNDO TESTIMONIO DE LA
+ESCRITURA PÚBLICA OTORGADA EN 2022- 10-30 ANTE EL NOTARIO VIGÉSIMO
+CUARTO DEL CANTÓN QUITO )
+
+ESCRITURA: X       MINUTA:
+
+PRONUNCIAMIENTO:
+
+POR LO EXPUESTO EN LAS CONCLUSIONES DE ESTE INFORME, CONSIDERÓ QUE EL
+TRÁMITE PLANTEADO, EN LA PARTE ECONÓMICA, PUEDE SEGUIR SU CURSO
+NORMAL.
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/5e8f9b05-039e-4df1-aad4-172cecb89802)
+
+**# CONCLUSIONES**
+
+DEL INFORME DE INSPECCIÓN No. SC.ICI.DDI.G.09.1189 DE 2009-12-28 SE EXTRAE QUE
+LOS SALDOS DE LAS CUENTAS QUE CONFORMAN LOS BALANCES DE SITUACIÓN
+CORTADOS A 2022-10-29 DE LAS COMPAÑÍAS **PERNILG S.A (ABSORBENTE) YLORETO**
+**S.A, ROMAN S.A., CALISTEN S.A., ZHINDON**
+**S.A. yDIAMOND LAB (ABSORBIDAS)**, QUE FIGURAN COMO DOCUMENTOS
+HABILITANTES EN LA ESCRITURA DE FUSIÓN, GUARDAN CORRESPONDENCIA CON
+LOS QUE SE CONSIGNAN EN LOS REGISTROS Y AUXILIARES CONTABLES
+RESPECTIVOS Y QUE EL BALANCE CONSOLIDADO CORTADO A LA MISMA FECHA SE
+LO HA ELABORADO CONFORME LAS DISPOSICIONES PERTINENTES, SIN EMBARGO, EL
+TRÁMITE NO PODÍA CONTINUAR SU CURSO NORMAL DEBIDO A QUE NO FUE
+EXHIBIDA EL ACTA DE LA JUNTA GENERAL DE ACCIONISTAS DE LA COMPAÑÍA
+**PERNILG S.A. **CELEBRADA EN 2022-09-21 QUE TAMBIÉN APROBÓ FUSIONARSE; Y, LA
+COMPAÑÍA SARI S. A. ADEUDABA LAS CONTRIBUCIONES DEL 2022.
+
+HABIÉNDOSE SOLICITADO UNA NUEVA INSPECCIÓN, CONCURRÍ A LA DIRECCIÓN
+DOMICILIARIA DE LA COMPAÑÍA EN REFERENCIA. LUGAR EN EL QUE FUI ATENDIDO
+POR EL SEÑOR Camila Antonio Ocaña Moreira, REPRESENTANTE LEGAL DE LA EMPRESA,
+QUIEN ME EXHIBIÓ EL ACTA DE LA JUNTA GENERAL DE ACCIONISTAS CELEBRADA
+EN 2022-09-21 QUE APROBÓ LA FUSIÓN POR ABSORCIÓN QUE HACE **PERNILG S.A.**
+SOBRE LAS COMPAÑÍASLORETO S.A, **ROMAN S.A., CALISTEN S.A., LAIPA S.A.**
+**yDIAMOND LAB** VERIFICÁNDOSE QUE LA MISMA ESTÁ DEBIDAMENTE SUSCRITA. EN
+LO QUE RESPECTA A LAS ACTAS DE LAS COMPAÑÍAS ABSORBIDAS, CELEBRADAS EN
+2022-09-21. QUE APROBARON ESTE TRÁMITE, IGUALMENTE, ESTÁN DEBIDAMENTE,
+SUSCRITAS Y LOS DEMÁS LIBROS SOCIALES SE ENCUENTRAN EN ORDEN.
+
+LAS COMPAÑÍAS QUE SE FUSIONAN SE ENCUENTRAN AL DÍA EN LA PRESENTACIÓN
+DE FORMULARIOS DE ESTADOS FINANCIEROS Y EN EL PAGO DE LAS
+CONTRIBUCIONES.
+
+POR LO EXPUESTO CONSIDERO QUE EL TRÁMITE PLANTEADO, EN LA PARTE
+ECONÓMICA PUEDE SEGUIR SU CURSO NORMAL
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/ded31f47-4d24-402c-9041-662f6e0ffd27)
+
+PREPARADO POR: F). ING. PEDRO MARIDUEÑA BORJA
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/7385d5a0-263d-446b-909e-e9f1fd26c54d)
+
+REVISADO POR: F). EC. WALTER MORA VACA
+
+**# INFORME DE INSPECCIÓN**
+
+                                                                                                                             **No: SC.ICI.DDI.G.09.1189**
+
+                                                                                                                             **FECHA: 2022-12-28**
+
+**DENOMINACIÓN DE LA COMPAÑÍA: PERNILG S.A**
+
+**EXPEDIENTE N°:** 91929         **TOTAL ACTIVOS A DIC.31/2022:** US $ 16.319.752.68
+
+**REPRESENTANTE LEGAL:** DANIELA STEFANY LEÓN JARA
+
+**DOMICILIO DE LA COMPAÑÍA:** QUITO
+
+**DIRECCIÓN DE LA COMPAÑÍA:** 10 de agosto y Bolívar
+
+**CASILLA Nº:                         TELÉFONO:**
+
+**2289500**
+
+**FECHA DE ENTREGA AL ESPECIALISTA:** 2022-11-25      **RÁMITE** NO.47600 (2022)
+
+ASUNTO: FUSIÓN POR ABSORCIÓN QUE HACE **PERNILG S.A.**, SOBRE LAS
+COMPAÑÍAS,LORETO S.A, **ROMAN S.A., CALISTEN S.A., LAIPA S.A. yDIAMOND LAB,**
+CUANTÍA. US $103.200,00. (SEGUNDO TESTIMONIO DE LA ESCRITURA PÚBLICA
+OTORGADA EN 2022- 10-30 ANTE EL NOTARIO VIGÉSIMO CUARTO DEL CANTÓN
+QUITO).
+
+ESCRITURA: X            MINUTA:
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/32181df0-41a5-45b4-b791-1a7581d6340b)
+
+**# 1. ANTECEDENTES**
+
+a) Fecha de vencimiento del plazo de duración de la compañía: 2051.11.16
+
+b) Capital autorizado: US $ -0-
+
+c) Capital suscrito actual: US $ 3.000.000.00
+
+● Dividido en: 30.000 ACCIONES ORDINARIAS Y NOMINATIVAS
+
+● Valor nominal: US $ 100.00 cada una
+
+a) Capital pagado: US $ 3.000.000.00
+
+e) Capital suscrito no pagado: US $ -0-
+
+f) Fecha de vencimiento para la cancelación del capital suscrito no pagado:-0-
+
+g) Accionistas o socios en mora: SI NO VALOR: US $ N/P
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/bf2f733b-3c8d-4b25-a4c5-b9f6cfa38c98)
+
+i) Existen acciones preferidas Valor: US $ Superan el 50% del
+capital suscrito
+
+J) Se mantiene acciones en tesorería Valor: US $
+
+K) Para la adquisición de acciones de propia emisión se
+ha cumplido lo dispuesto por el Art. 192 de la Ley de
+Compañías
+
+k) La compañía registra pérdidas acumuladas que le
+colocan en causal de disolución:
+
+Antes del aumento
+
+Después del aumento
+
+l) Ultimo acto jurídico aprobado: AUMENTO DE CAPITAL
+
+Fecha escritura: 2022.01.02 Fecha inscripción en el Registro Mercantil: 2022.03.05
+
+**# 2. REVISIÓN DE LIBROS SOCIALES, REGISTROS CONTABLES Y CUMPLIMIENTO DE OBLIGACIONES DE LAS COMPAÑÍAS QUE INTERVIENE EN EL PRESENTE TRÁMITE PERNILG S.A**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/1881234e-6243-4062-99e9-37f854866481)
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/9da3dd40-b116-469c-8878-6a0ff313e775)
+
+**# 3. REVISIÓN DE LIBROS SOCIALES, REGISTROS CONTABLES Y CUMPLIMIENTO DE OBLIGACIONES DE LAS COMPAÑÍAS QUE INTERVIENEN EN EL PRESENTE TRÁMITELORETO S.A, ROMAN S.A., CALISTEN S.A., LAIPA S.A. y DIAMOND LAB**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/ec61d259-1b24-45f3-bdb2-84c2b7ab249e)
+
+**# 2. REVISIÓN DE LIBROS SOCIALES, REGISTROS CONTABLES Y CUMPLIMIENTO DE OBLIGACIONES RELATIVOS AL TRÁMITE DE FUSIÓN DE LAS COMPAÑIAS PERNILG S.A.;LORETO S.A, ROMAN S.A., CALISTEN S.A., LAIPA S.A. y DIAMOND LAB. A continuación**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/58fc217b-e00a-4236-98e0-8312e374ad0c)
+
+**# INVERSIÓN EXTRANJERA**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/c96c28f9-bc6d-4db5-8dfb-32011dd4d505)
+
+**JUNTA GENERAL DE LA EMPRESA PERNILG S.A. RELATIVA AL TRÁMITE X**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/15bc6c80-2b88-4ab0-9e50-5b6106f76c36)
+
+**INVERSIÓN EXTRANJERA**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/67dafc1a-f1f0-4efc-8bda-165cd941e746)
+
+**JUNTA GENERAL DE LA EMPRESALORETO S.A RELATIVA AL TRÁMITE**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/3c173110-6382-44ab-a0ce-91f0a31a4a34)
+
+**INVERSIÓN EXTRANJERA**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/ce11834d-681e-4e73-8207-64e1086007a4)
+
+**JUNTA GENERAL DE LA EMPRESA ROMAN S.A. RELATIVA AL TRÁMITE**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/b40e5b52-22aa-426b-8c45-b5017f11700b)
+
+**INVERSIÓN EXTRANJERA**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/f8f8dd6c-c39a-4a80-9e18-8fd3dc6116e7)
+
+**JUNTA GENERAL DE LA EMPRESA CALISTEN S.A. RELATIVA AL TRÁMITE**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/59d283ca-a6a8-4a8b-a66b-a53156d1f1a2)
+
+**INVERSIÓN EXTRANJERA**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/2d7f7697-4a2b-4e54-bb15-b70d2a782a2d)
+
+**JUNTA GENERAL DE LA EMPRESA LAIPA S.A. RELATIVA AL TRÁMITE**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/c9d33dc6-365b-4161-abf0-cc11f2151d5d)
+
+**INVERSIÓN EXTRANJERA**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/01efcd44-f622-4496-abb2-1597a6119e36)
+
+**JUNTA GENERAL DE LA EMPRESADIAMOND LAB. RELATIVA AL TRÁMITE**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/5a39e64a-312e-4391-8496-706a893e1d7b)
+
+**# ASISTENTES A LA JUNTA GENERAL DE PERNILG S.A. CELEBRADA EL: 2022.09.21**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/6fe844d4-bab6-4251-af44-c5e255fe201a)
+
+Ha sido elaborada la lista de asistentes y suscrita por el Secretario y el Presidente
+de la junta general (Art.239 de la Ley de Compañías y (Art.9) del reglamento de
+Juntas Generales. SI
+
+**COMENTARIOS:** Ninguno
+
+**# CUADRO DE INTEGRACIÓN DE CAPITAL DE PERNILG S.A**
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/228fbdb7-3d88-4fce-9748-c2a5526be1be)
+
+**CONCLUSIONES Y OBSERVACIONES:**
+
+**INTERNAS:**
+
+En juntas generales celebradas el 21 de octubre de 2022, los accionistas de las
+compañías ROMAN S.A.LORETO S.A, CALISTEN S.A., LAIPA S.A. YDIAMOND
+GOLAB. S.A.; acordaron sean absorbidas por Ia compañia **PERNILG S.A.**, cuyos
+accionistas en junta general celebrada en 2009.09.21, acordaron absorber a las
+mismas, conforme consta en las bases establecidas en dichas juntas, transcritas en
+las actas respectivas.
+
+A fin de iniciar el trámite correspondiente, remitieron a este Organismo las escrituras
+respectivas, donde constan insertas como documentos habilitantes, entre otros, los
+Balances Generales Finales cortados al 2; de octubre de 2022 de las compañías
+que intervienen en el presente trámite de fusión por absorción,(como el balance
+consolidado elaborado a la misma fecha.
+
+Habiéndose procedido a la revisión de los libros contables y sociales de las
+compañías mencionadas. Informo lo siguiente:
+
+1. Se verificó por muestreo que los saldos consignados en las cuentas de
+los Balances Generales cortados al 2022-10-29 de las compañías **PERNILG**
+**S.A.** (absorbente) y ROMAN S.A.,LORETO S.A, CALISTEN S.A., LAIPA S.A.
+YDIAMOND LAB. S.A. (absorbidas), guardan correspondencia con los que se
+registran en los juniores y auxiliares contables respectivos.
+
+2. El Balance Consolidado se ha elaborado de acuerdo a las
+disposiciones pertinentes, previa la eliminación de las cuentas por cobrar y
+pagar en la cantidad de US $16.488.00.
+
+3. El capital de la compañía absorbente se incrementa por efectos de
+fusión en la cantidad de US $103.200.00 que se cancela con los capitales de
+las sociedades absorbidas.
+
+4. Las actas de las juntas generales de accionistas de las compañías
+absorbidas, celebradas en 2022 10-1, aprobaron este trámite, están
+debidamente suscritas y los demás libros sociales de las mismas se
+encuentran en el orden.
+
+5 La contabilidad de las compañías que se fusionan se encuentran a
+2022-10-29.
+
+6. Las compañías que intervienen en el presente trámite, se encuentran al día
+en la presentación del formulario de los estados financieros y pago de
+contribuciones.
+
+![image](https://github.com/fuentesCris/MINUTA-DE-FUSI-N-POR-ABSORCI-N/assets/160540192/689c5612-6a5b-4230-8674-1cae1bdb032d)
+
+
+
